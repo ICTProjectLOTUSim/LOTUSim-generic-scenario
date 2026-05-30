@@ -85,7 +85,7 @@ class X500(Agent):
 
     def _start_px4_sitl(self) -> None:
         px4_path = os.environ.get("PX4_AUTOPILOT_PATH", os.path.expanduser("~/PX4-Autopilot"))
-        gz_world = os.environ.get("PX4_GZ_WORLD", "aerialPx4World")
+        gz_world = os.environ.get("PX4_GZ_WORLD", "aerialWorld")
         px4_log_path = os.environ.get("PX4_SITL_LOG", os.path.join(px4_path, "px4_sitl.log"))
 
         dataman_path = os.path.join(px4_path, "dataman")
