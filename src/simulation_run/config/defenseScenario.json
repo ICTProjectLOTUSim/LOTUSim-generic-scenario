@@ -1,5 +1,6 @@
 {
   "world_file": "defenseScenario.world",
+  "aerial_world": "aerialWorld.world",
 
   "agents": {
     "Lrauv": {
@@ -84,7 +85,9 @@
         [20.0, 100.0, 20.0, 0.0, 0.0, 0.0]
       ],
       "model": "model.sdf",
-      "xdyn": false
+      "xdyn": false,
+      "px4": true,
+      "px4_control": "manual"
     }
   },
 
