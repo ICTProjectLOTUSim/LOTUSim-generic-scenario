@@ -263,6 +263,7 @@ Once your configuration is ready, you can launch the simulation:
     ```
 
     To launch the PX4-enabled X500 scenario:
+    **Please Note this is a redundant launch command as there will be no wind physics features included in the LOTUSim if this command is used**
 
     ```sh
     ./src/simulation_run/executable/scenario_launch.sh --config $HOME/Documents/workspace/lotusim/LOTUSim-generic-scenario/src/simulation_run/config/defenseScenarioPx4.json --debug
